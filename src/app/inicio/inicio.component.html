@@ -1,0 +1,85 @@
+<main>
+    <!-- Banner Principal -->
+    <section class="banner" [style.backgroundImage]="'url(' + bannerImage + ')'" >
+        <div class="overlay">
+          <h1>3 ACEROS DCV</h1>
+          <p>DESARROLLO INDUSTRIAL</p>
+        </div>
+    </section>
+
+    <!--<section class="linea-bajo-banner"></section>-->
+
+      <!-- Frase Motivadora -->
+    <section class="slogan">
+      <h2>Innovación y calidad en cada proyecto</h2>
+      <p>Somos líderes en soluciones industriales, ofreciendo maquinaria, maquinados y herramientas de alta calidad.</p>
+    </section>
+  
+    <!-- Menú Visual con Imágenes -->
+<section class="menu-visual">
+  <!--<button class="arrow left-arrow" (click)="scrollMenu(-1)">&lt;</button>-->
+  <div class="menu-container" #menuContainer>
+    <div class="menu-item" *ngFor="let item of menuItems">
+      <a [routerLink]="item.link">
+        <div class="menu-content">
+          <img [src]="item.image" [alt]="item.title" class="menu-image">
+          <span class="menu-text">{{ item.title }}</span>
+        </div>
+      </a>
+    </div>
+  </div>
+  <!--<button class="arrow right-arrow" (click)="scrollMenu(1)">&gt;</button>-->
+</section>
+
+<!-- Sección General con tres apartados -->
+<section class="inicio-grid">
+  <!-- Marcas con las que trabajamos -->
+  <div class="card">
+    <div class="card-icon">
+     <!-- <img src="assets/icons/marcas-icon.png" alt="Marcas Icon">-->
+    </div>
+    <h2>Nuestras Marcas</h2>
+    <p>Trabajamos con las mejores marcas de la industria, garantizando calidad y tecnología en cada proyecto.</p>
+    <div class="logos-container">
+      <img src="assets/images/marcas/delta.png" alt="Delta">
+      <img src="assets/images/marcas/siemens.png" alt="Siemens">
+      <img src="assets/images/marcas/yaskawa.png" alt="Yaskawa">
+      <img src="assets/images/marcas/omron.png" alt="Omron">
+    </div>
+    <a href="/marcas" class="btn">Ver más</a>
+  </div>
+
+  <!-- Maquinados Industriales -->
+  <div class="card">
+    <div class="card-icon">
+     <!-- <img src="assets/icons/maquinados-icon.png" alt="Maquinados Icon">-->
+    </div>
+    <h2>Maquinados Industriales</h2>
+    <p>Ofrecemos precisión y calidad en cada maquinado con materiales resistentes y de alto rendimiento.</p>
+    <ul class="material-list">
+      <li>Aceros al Carbón</li>
+      <li>Acero Inoxidable</li>
+      <li>Aluminio</li>
+      <li>Plásticos Industriales</li>
+    </ul>
+    <a href="/maquinados" class="btn">Ver más</a>
+  </div>
+
+  <!-- Venta de Herramientas -->
+  <div class="card">
+    <div class="card-icon">
+      <!--<img src="assets/icons/herramientas-icon.png" alt="Herramientas Icon">-->
+    </div>
+    <h2>Venta de Herramientas</h2>
+    <p>Disponemos de herramientas de alta calidad para la industria, ideales para cualquier proyecto.</p>
+    <div class="tools-gallery">
+      <img src="assets/images/herramientas/herramienta1.png" alt="Herramienta 1">
+      <img src="assets/images/herramientas/herramienta2.png" alt="Herramienta 2">
+    </div>
+    <a href="/herramientas" class="btn">Ver más</a>
+  </div>
+</section>
+
+
+  </main>
+  

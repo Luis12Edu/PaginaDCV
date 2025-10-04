@@ -1,0 +1,111 @@
+/* Contenedor principal */
+.contacto-container {
+    text-align: center;
+    background: #dddbdb; /* Fondo oscuro estilo industrial */
+    color: white;
+    padding: 50px 20px;
+  }
+  
+  /* Encabezado */
+  .contacto-header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #f46624; /* Naranja industrial */
+  }
+  .contacto-header p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: black;
+  }
+  
+  /* Sección de iconos */
+  .contacto-info {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 40px;
+  }
+  
+  .contacto-item {
+    text-align: center;
+    font-size: 18px;
+    transition: transform 0.3s ease-in-out;
+  }
+
+  .contacto-item p {
+    color: black;
+  }
+  
+  .contacto-item i {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #f46624;
+  }
+  
+  .contacto-item:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Contenedor del formulario y mapa */
+  .contacto-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  
+  /* Formulario de contacto */
+  .contacto-form {
+    background: #030257;
+    padding: 20px;
+    border-radius: 8px;
+    width: 40%;
+    min-width: 300px;
+    box-sizing: border-box;
+    margin-left: 30px;  /* Centra el formulario con el espacio adecuado */
+    margin-right: 30px; /* Centra el formulario con el espacio adecuado */
+  }
+  
+  .contacto-form h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #f46624;
+  }
+  
+  .contacto-form input, 
+  .contacto-form textarea {
+    width: calc(100% - 20px); /* Resta el padding para evitar que se desborde */
+    padding: 10px;
+    margin: 0 auto; /* Centra los elementos horizontalmente */
+    margin-bottom: 20px; /* Aumenta o disminuye este valor para ajustar el espacio */
+    display: block; /* Asegura que ocupen una línea completa */
+    text-align: left; /* Asegura que el texto dentro del input esté alineado a la izquierda */
+    border: 1px solid #ccc; /* Agrega un borde para mejorar la visibilidad */
+    box-sizing: border-box; /* Hace que el padding no afecte el ancho total */
+  }
+  
+  .contacto-form button {
+    background: #f46624;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+    border-radius: 5px;
+  }
+  
+  .contacto-form button:hover {
+    background: #d28d20;
+  }
+  
+  /* Mapa */
+  .contacto-mapa {
+    width: 40%;
+    min-width: 300px;
+    height: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
